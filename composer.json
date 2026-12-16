@@ -1,0 +1,9 @@
+{
+    "name": "drupal/copythemeblocks",
+    "type": "drupal-module",
+    "description": "Copies blocks from a region of one theme to a region of another theme, keeping their settings and order.",
+    "license": "GPL-3.0-or-later",
+    "require": {
+        "drupal/core": "^10.5 || ^11 || ^12"
+    }
+}

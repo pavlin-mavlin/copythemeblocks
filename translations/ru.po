@@ -1,0 +1,122 @@
+# Russian translation of Copy Theme Blocks.
+msgid ""
+msgstr ""
+"Project-Id-Version: copythemeblocks\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=((((n%10)==1)&&((n%100)!=11))?(0):(((((n%10)>=2)&&((n%10)<=4))&&(((n%100)<10)||((n%100)>=20)))?(1):2));\n"
+
+msgid "Copy Theme Blocks"
+msgstr "Копирование блоков темы"
+
+msgid "Copies blocks from a region of one theme to a region of another theme, keeping their settings and order."
+msgstr "Копирует блоки из региона одной темы в регион другой темы с сохранением настроек и порядка."
+
+msgid "Copy and delete theme blocks"
+msgstr "Копирование и удаление блоков тем"
+
+msgid "Copy blocks between theme regions and delete all blocks of a region."
+msgstr "Копирование блоков между регионами тем и удаление всех блоков региона."
+
+msgid "Copy theme blocks"
+msgstr "Копирование блоков темы"
+
+msgid "Copy blocks from a region of one theme to a region of another theme, or delete all blocks of a region."
+msgstr "Копирование блоков из региона одной темы в регион другой темы или удаление всех блоков региона."
+
+msgid "Delete blocks in region"
+msgstr "Удаление блоков в регионе"
+
+msgid "There are no installed themes."
+msgstr "Нет установленных тем оформления."
+
+msgid "Choose a region of the source theme and a region of the target theme. \"Copy blocks\" creates in the target region copies of all blocks of the source region, with the same settings, visibility conditions, status and order. \"Delete blocks in target region\" removes every block of the target region."
+msgstr "Выберите регион исходной темы и регион целевой темы. «Копировать блоки» создаст в целевом регионе копии всех блоков исходного региона с теми же настройками, условиями видимости, статусом и порядком. «Удалить блоки в целевом регионе» удалит все блоки целевого региона."
+
+msgid "Source: copy blocks from"
+msgstr "Откуда копировать"
+
+msgid "Target: copy blocks to"
+msgstr "Куда копировать"
+
+msgid "Copy blocks"
+msgstr "Копировать блоки"
+
+msgid "Delete blocks in target region"
+msgstr "Удалить блоки в целевом регионе"
+
+msgid "Theme"
+msgstr "Тема оформления"
+
+msgid "Region"
+msgstr "Регион"
+
+msgid "Blocks in this region: @count"
+msgstr "Блоков в регионе: @count"
+
+msgid "Block"
+msgstr "Блок"
+
+msgid "Machine name"
+msgstr "Машинное имя"
+
+msgid "Plugin"
+msgstr "Плагин"
+
+msgid "Weight"
+msgstr "Вес"
+
+msgid "Status"
+msgstr "Состояние"
+
+msgid "Enabled"
+msgstr "Включён"
+
+msgid "Disabled"
+msgstr "Отключён"
+
+msgid "There are no blocks in this region."
+msgstr "В этом регионе нет блоков."
+
+msgid "The source and the target region must differ."
+msgstr "Исходный и целевой регионы должны различаться."
+
+msgid "There are no blocks to copy in the source region."
+msgstr "В исходном регионе нет блоков для копирования."
+
+msgid "There are no blocks to delete in the target region."
+msgstr "В целевом регионе нет блоков для удаления."
+
+msgid "Copied 1 block from region %source_region (%source_theme) to region %target_region (%target_theme)."
+msgid_plural "Copied @count blocks from region %source_region (%source_theme) to region %target_region (%target_theme)."
+msgstr[0] "Скопирован @count блок из региона %source_region (%source_theme) в регион %target_region (%target_theme)."
+msgstr[1] "Скопировано @count блока из региона %source_region (%source_theme) в регион %target_region (%target_theme)."
+msgstr[2] "Скопировано @count блоков из региона %source_region (%source_theme) в регион %target_region (%target_theme)."
+
+msgid "Copying blocks failed: @message"
+msgstr "Не удалось скопировать блоки: @message"
+
+msgid "@label (@id)"
+msgstr "@label (@id)"
+
+msgid "Blocks to be deleted: @count"
+msgstr "Будут удалены блоки (@count):"
+
+msgid "Delete all blocks in region %region of theme %theme?"
+msgstr "Удалить все блоки в регионе %region темы %theme?"
+
+msgid "This action cannot be undone."
+msgstr "Это действие нельзя отменить."
+
+msgid "Delete blocks"
+msgstr "Удалить блоки"
+
+msgid "Deleted 1 block from region %region (%theme)."
+msgid_plural "Deleted @count blocks from region %region (%theme)."
+msgstr[0] "Удалён @count блок из региона %region (%theme)."
+msgstr[1] "Удалено @count блока из региона %region (%theme)."
+msgstr[2] "Удалено @count блоков из региона %region (%theme)."
+
+msgid "Deleting blocks failed: @message"
+msgstr "Не удалось удалить блоки: @message"

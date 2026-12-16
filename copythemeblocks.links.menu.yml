@@ -1,0 +1,5 @@
+copythemeblocks.form:
+  title: 'Copy theme blocks'
+  description: 'Copy blocks from a region of one theme to a region of another theme, or delete all blocks of a region.'
+  route_name: copythemeblocks.form
+  parent: system.admin_config_ui

@@ -1,0 +1,4 @@
+services:
+  copythemeblocks.block_copier:
+    class: Drupal\copythemeblocks\BlockCopier
+    arguments: ['@entity_type.manager', '@theme_handler']

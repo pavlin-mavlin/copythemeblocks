@@ -1,0 +1,4 @@
+administer copythemeblocks:
+  title: 'Copy and delete theme blocks'
+  description: 'Copy blocks between theme regions and delete all blocks of a region.'
+  restrict access: true

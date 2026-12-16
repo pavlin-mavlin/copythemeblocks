@@ -1,0 +1,10 @@
+name: 'Copy Theme Blocks'
+type: module
+description: 'Copies blocks from a region of one theme to a region of another theme, keeping their settings and order.'
+package: Administration
+core_version_requirement: ^10.5 || ^11 || ^12
+configure: copythemeblocks.form
+dependencies:
+  - drupal:block
+'interface translation project': copythemeblocks
+'interface translation server pattern': modules/copythemeblocks/translations/%language.po

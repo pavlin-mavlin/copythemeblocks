@@ -1,0 +1,21 @@
+copythemeblocks.form:
+  path: '/admin/config/user-interface/copythemeblocks'
+  defaults:
+    _form: '\Drupal\copythemeblocks\Form\CopyThemeBlocksForm'
+    _title: 'Copy theme blocks'
+  requirements:
+    _permission: 'administer copythemeblocks,administer blocks'
+  options:
+    _admin_route: TRUE
+
+copythemeblocks.delete_confirm:
+  path: '/admin/config/user-interface/copythemeblocks/delete/{theme}/{region}'
+  defaults:
+    _form: '\Drupal\copythemeblocks\Form\DeleteRegionBlocksForm'
+    _title: 'Delete blocks in region'
+  requirements:
+    _permission: 'administer copythemeblocks,administer blocks'
+    theme: '[a-z0-9_]+'
+    region: '[A-Za-z0-9_\-]+'
+  options:
+    _admin_route: TRUE
